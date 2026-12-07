@@ -21,6 +21,7 @@ lockfile = true
 
 [monorepo]
 config_roots = ["web", "docs", "stemma"]
+lockfile = false
 
 [tasks.go-deps]
 run = "go mod download"

@@ -2,4 +2,49 @@
 
 lockfile_version = 4
 
-[tools]
+[[tools."github:woodleighschool/stemma"]]
+version = "0.12.4"
+backend = "github:woodleighschool/stemma"
+specifiers = ["v0.12.4"]
+
+[tools."github:woodleighschool/stemma"."platforms.linux-arm64"]
+checksum = "sha256:f1b440c0841644b0e7b36d9d5366cc4018e1b804a37fd4aa8a091968094b35e2"
+checksum_source = "mise-versions"
+url = "https://github.com/woodleighschool/stemma/releases/download/v0.12.4/stemma_0.12.4_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/woodleighschool/stemma/releases/assets/735484961"
+
+[tools."github:woodleighschool/stemma"."platforms.linux-arm64-musl"]
+checksum = "sha256:f1b440c0841644b0e7b36d9d5366cc4018e1b804a37fd4aa8a091968094b35e2"
+checksum_source = "mise-versions"
+url = "https://github.com/woodleighschool/stemma/releases/download/v0.12.4/stemma_0.12.4_linux_arm64.tar.gz"
+url_api = "https://api.github.com/repos/woodleighschool/stemma/releases/assets/735484961"
+
+[tools."github:woodleighschool/stemma"."platforms.linux-x64"]
+checksum = "sha256:ed9a629b8a55b2d43b76b3d81fcd88725b1d1d6cd1466a1f110fbaa15ce77261"
+checksum_source = "mise-versions"
+url = "https://github.com/woodleighschool/stemma/releases/download/v0.12.4/stemma_0.12.4_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/woodleighschool/stemma/releases/assets/735484963"
+
+[tools."github:woodleighschool/stemma"."platforms.linux-x64-musl"]
+checksum = "sha256:ed9a629b8a55b2d43b76b3d81fcd88725b1d1d6cd1466a1f110fbaa15ce77261"
+checksum_source = "mise-versions"
+url = "https://github.com/woodleighschool/stemma/releases/download/v0.12.4/stemma_0.12.4_linux_amd64.tar.gz"
+url_api = "https://api.github.com/repos/woodleighschool/stemma/releases/assets/735484963"
+
+[tools."github:woodleighschool/stemma"."platforms.macos-arm64"]
+checksum = "sha256:062fcaf481396b5c1fea09ec2263da1dd30b926e44f0c168ae1e72eedf5c89cf"
+checksum_source = "mise-versions"
+url = "https://github.com/woodleighschool/stemma/releases/download/v0.12.4/stemma_0.12.4_darwin_arm64.tar.gz"
+url_api = "https://api.github.com/repos/woodleighschool/stemma/releases/assets/735485046"
+
+[tools."github:woodleighschool/stemma"."platforms.macos-x64"]
+checksum = "sha256:4d98449dea4611ad21226674953fbccb85d7d904e8c24c7e13aaabb1dee252f8"
+checksum_source = "mise-versions"
+url = "https://github.com/woodleighschool/stemma/releases/download/v0.12.4/stemma_0.12.4_darwin_amd64.tar.gz"
+url_api = "https://api.github.com/repos/woodleighschool/stemma/releases/assets/735485091"
+
+[tools."github:woodleighschool/stemma"."platforms.windows-x64"]
+checksum = "sha256:b9412536c7cf2d085e1c39dfd6e0dee3159f385e58653eca5ba31ca4271ca777"
+checksum_source = "mise-versions"
+url = "https://github.com/woodleighschool/stemma/releases/download/v0.12.4/stemma_0.12.4_windows_amd64.zip"
+url_api = "https://api.github.com/repos/woodleighschool/stemma/releases/assets/735485206"
