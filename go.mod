@@ -33,7 +33,7 @@ require (
 	github.com/woodleighschool/goodies/auth v1.2.0
 	github.com/woodleighschool/goodies/bloby v1.4.2
 	github.com/woodleighschool/goodies/pglock v0.1.2
-	golang.org/x/sys v0.50.0
+	golang.org/x/sys v0.51.0
 	golang.org/x/term v0.48.0
 	golang.org/x/text v0.44.0
 	google.golang.org/protobuf v1.36.12
