@@ -52,7 +52,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Setup Mise
+      - name: Set up mise
         uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
           install_args: --locked go golangci-lint jactionlint
@@ -77,7 +77,7 @@ jobs:
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ~/.cache/golangci-lint
-          key: ${{ runner.os }}-${{ runner.arch }}-golangci-lint-${{ hashFiles('go.sum', '.golangci.yml', '.mise/mise.lock') }}
+          key: ${{ runner.os }}-${{ runner.arch }}-golangci-lint-${{ hashFiles('go.sum', '.golangci.yml', 'mise.lock') }}
 
       - name: Check Go formatting
         run: mise run go-fmt-check
@@ -120,7 +120,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Setup Mise
+      - name: Set up mise
         uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
           install_args: --locked go golangci-lint go:golang.org/x/vuln/cmd/govulncheck
@@ -145,7 +145,7 @@ jobs:
         uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
         with:
           path: ~/.cache/golangci-lint
-          key: ${{ runner.os }}-${{ runner.arch }}-stemma-golangci-lint-${{ hashFiles('stemma/go.sum', 'stemma/.golangci.yml', '.mise/mise.lock') }}
+          key: ${{ runner.os }}-${{ runner.arch }}-stemma-golangci-lint-${{ hashFiles('stemma/go.sum', 'stemma/.golangci.yml', 'mise.lock') }}
 
       - name: Check Go formatting
         run: mise run //stemma:fmt-check
@@ -175,10 +175,10 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Setup Mise
+      - name: Set up mise
         uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
-          install_args: --locked go node pnpm oxfmt
+          install_args: --locked go node pnpm github:oxc-project/oxc
 
       - name: Resolve Go cache
         id: go-cache
@@ -234,7 +234,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Setup Mise
+      - name: Set up mise
         uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
           install_args: --locked go
@@ -268,7 +268,7 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Setup Mise
+      - name: Set up mise
         uses: jdx/mise-action@7e2b3c3d1450331892809a84e22e30e3f52c1e92 # v5.5.0
         with:
           install_args: --locked go go:golang.org/x/vuln/cmd/govulncheck

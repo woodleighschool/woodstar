@@ -4,6 +4,7 @@
     "CHANGELOG.md",
     ".release-please-manifest.json",
     ".mise/locks/",
+    "**/.mise.toml",
     "schema/osquery_fleet_schema.json",
   ],
 }
