@@ -1,3 +1,6 @@
 packages: []
 minimumReleaseAgeExclude:
   - "@woodleighschool/*"
+
+overrides:
+  "@hey-api/shared@0.5.0>cross-spawn": ^7.1.2
