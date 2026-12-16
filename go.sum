@@ -1,5 +1,5 @@
-buf.build/gen/go/northpolesec/protos/protocolbuffers/go v1.36.12-20261212001810-d7bc9b90d7ff.2 h1:k2OkDIwcS+6m08yGZfWSDZfGzbw9Wdy4tra5K4tJerM=
-buf.build/gen/go/northpolesec/protos/protocolbuffers/go v1.36.12-20261212001810-d7bc9b90d7ff.2/go.mod h1:zG4BsQXlYqt56Eo/qMDy6CSMr2qSsUIoqaCqPOqPnyI=
+buf.build/gen/go/northpolesec/protos/protocolbuffers/go v1.36.12-20261215025259-deebf32f2551.2 h1:5VpRvTC77vYlFp4FLHDS0CkNTFQmDcTEZ7NmQQfNdu4=
+buf.build/gen/go/northpolesec/protos/protocolbuffers/go v1.36.12-20261215025259-deebf32f2551.2/go.mod h1:zG4BsQXlYqt56Eo/qMDy6CSMr2qSsUIoqaCqPOqPnyI=
 cel.dev/cel-go v0.33.4 h1:9hd5BRPQZwj81qOddEXh0WhE1N3shkG3ad89pSqk+iU=
 cel.dev/cel-go v0.33.4/go.mod h1:DnVip7tpJSsgZymwfT+m1tnEVy3ivAjSMXPx12YrMkU=
 cel.dev/expr v0.25.3 h1:A2jO8jwOugrrovveCWfj0KEZOfqiLgAcwjpHPhzIGw0=
