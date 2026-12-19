@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.0.6](https://github.com/woodleighschool/woodstar/compare/stemma-v2.0.5...stemma-v2.0.6) (2026-12-19)
+
+
+### Bug Fixes
+
+* **go:** update module github.com/woodleighschool/goodies/auth (v1.2.0 → v1.2.1) ([#908](https://github.com/woodleighschool/woodstar/issues/908)) ([df9c9aa](https://github.com/woodleighschool/woodstar/commit/df9c9aaeeea0a93b0411cede9447d87998f7619f))
+* **go:** update module github.com/woodleighschool/goodies/bloby (v1.4.2 → v1.4.3) ([#909](https://github.com/woodleighschool/woodstar/issues/909)) ([e261084](https://github.com/woodleighschool/woodstar/commit/e261084c47c406e585ccc211b8e25356c39fea10))
+* **go:** update module github.com/woodleighschool/woodstar (v0.12.4 → v0.12.5) ([#903](https://github.com/woodleighschool/woodstar/issues/903)) ([759f336](https://github.com/woodleighschool/woodstar/commit/759f336aaf25e9d624f06e15166215d226646e13))
+
 ## [2.0.5](https://github.com/woodleighschool/woodstar/compare/stemma-v2.0.4...stemma-v2.0.5) (2026-12-17)
 
 
