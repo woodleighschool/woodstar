@@ -11,7 +11,7 @@ golangci-lint = "2.16.0"
 air = "1.68.0"
 lefthook = "2.3.3"
 arbitre = "v3.1.0"
-"github:oxc-project/oxc" = { version = "0.83.0", version_prefix = "oxfmt_v", matching_regex = "^oxfmt-", rename_exe = "oxfmt" }
+"github:oxc-project/oxc" = { version = "0.84.0", version_prefix = "oxfmt_v", matching_regex = "^oxfmt-", rename_exe = "oxfmt" }
 mkcert = "1.4.4"
 "go:github.com/pressly/goose/v3/cmd/goose" = "v3.30.2"
 
