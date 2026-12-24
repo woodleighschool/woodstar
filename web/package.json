@@ -25,7 +25,7 @@
     "@dnd-kit/helpers": "^0.5.4",
     "@dnd-kit/react": "^0.5.4",
     "@lezer/highlight": "^1.2.5",
-    "@marcbachmann/cel-js": "^8.0.0",
+    "@marcbachmann/cel-js": "^8.0.1",
     "@sgress454/node-sql-parser": "5.4.0-fork.2",
     "@tanstack/react-form": "^1.33.6",
     "@tanstack/react-query": "^5.108.9",
