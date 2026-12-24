@@ -222,8 +222,8 @@ importers:
         specifier: ^1.2.5
         version: 1.2.5
       '@marcbachmann/cel-js':
-        specifier: ^8.0.0
-        version: 8.0.0
+        specifier: ^8.0.1
+        version: 8.0.1
       '@sgress454/node-sql-parser':
         specifier: 5.4.0-fork.2
         version: 5.4.0-fork.2
@@ -768,8 +768,8 @@ packages:
     resolution: {integrity: sha512-9I2Zn6+NJLfaGoz9jN3lpwDgAYvfGeNYdbAIjJOqzs4Tpc+VU3Jqq4IofSUBKajiDS8k9fZIg18/z13mpk1bsA==}
     engines: {node: '>=8'}
 
-  '@marcbachmann/cel-js@8.0.0':
-    resolution: {integrity: sha512-oaTrAziGr3zDLFiMt/yLU3nZuRMawyWQB5X1a0I7s9eGy3JYzX9l8ZXXHyMd64nzbeVFZTewuUShwsZQdK6UCA==}
+  '@marcbachmann/cel-js@8.0.1':
+    resolution: {integrity: sha512-/NKNKHujT17NfCPTSI1tFhuCnwDoGw9SI0Xo6JkDiin4S3EqRXpMkiO9GyALgo9djPfK4b+kYYCl0H4CaF2mug==}
     engines: {node: '>=20.19.0'}
     hasBin: true
 
@@ -3963,7 +3963,7 @@ snapshots:
 
   '@lukeed/ms@2.0.2': {}
 
-  '@marcbachmann/cel-js@8.0.0': {}
+  '@marcbachmann/cel-js@8.0.1': {}
 
   '@marijn/find-cluster-break@1.0.4': {}
 
