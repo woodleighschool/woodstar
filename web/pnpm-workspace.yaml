@@ -4,3 +4,10 @@ minimumReleaseAgeExclude:
 
 overrides:
   "@hey-api/shared@0.5.0>cross-spawn": ^7.1.2
+  "@hey-api/openapi-ts@0.99.0>typescript:peer": "-"
+
+# The generator uses the compiler API removed in TypeScript 7.
+packageExtensions:
+  "@hey-api/openapi-ts@0.99.0":
+    dependencies:
+      typescript: 6.0.3
