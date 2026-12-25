@@ -20,7 +20,7 @@
     "@codemirror/language": "^6.13.1",
     "@codemirror/legacy-modes": "^6.5.5",
     "@codemirror/state": "^6.7.6",
-    "@codemirror/view": "6.44.4",
+    "@codemirror/view": "6.44.5",
     "@dnd-kit/abstract": "^0.5.4",
     "@dnd-kit/helpers": "^0.5.4",
     "@dnd-kit/react": "^0.5.4",
