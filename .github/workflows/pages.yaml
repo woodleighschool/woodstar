@@ -9,7 +9,8 @@ on:
     paths:
       - docs/**
       - web/openapi.yaml
-      - .mise/**
+      - .mise.toml
+      - mise.lock
       - .github/workflows/**
   workflow_dispatch:
 
