@@ -1,5 +1,42 @@
 # Changelog
 
+## [0.12.6](https://github.com/woodleighschool/woodstar/compare/v0.12.5...v0.12.6) (2026-12-26)
+
+
+### Bug Fixes
+
+* **ci:** track the root mise config and lockfile ([dc0c2c0](https://github.com/woodleighschool/woodstar/commit/dc0c2c0109cdd8eba28cfeb3a81a4ae85c5ce1ba))
+* **go:** update module cel.dev/cel-go (v0.33.4 → v0.33.5) ([#911](https://github.com/woodleighschool/woodstar/issues/911)) ([36ffcff](https://github.com/woodleighschool/woodstar/commit/36ffcff7e1c2bd441b5c8adba830eef6cfafdd73))
+* **go:** update module github.com/coder/websocket (v1.8.16 → v1.8.17) ([#922](https://github.com/woodleighschool/woodstar/issues/922)) ([b630bf8](https://github.com/woodleighschool/woodstar/commit/b630bf85c11f15f89ec80d7326ffca0cd722198b))
+* **go:** update module github.com/gabriel-vasile/mimetype (v1.4.16 → v1.4.17) ([#923](https://github.com/woodleighschool/woodstar/issues/923)) ([fad94cd](https://github.com/woodleighschool/woodstar/commit/fad94cd42a1d17ba7f15371ad29a74a71aac1dcf))
+* **go:** update module github.com/microsoftgraph/msgraph-sdk-go (v1.108.0 → v1.109.0) ([#904](https://github.com/woodleighschool/woodstar/issues/904)) ([0e97b0c](https://github.com/woodleighschool/woodstar/commit/0e97b0c0458a87f9e082e93652e55fa1b6479b9c))
+* **go:** update module github.com/oschwald/geoip2-golang/v2 (v2.5.0 → v2.6.0) ([#942](https://github.com/woodleighschool/woodstar/issues/942)) ([fed5738](https://github.com/woodleighschool/woodstar/commit/fed5738a96016c63bd58794ead3c560b596aebc0))
+* **go:** update module github.com/oschwald/geoip2-golang/v2 (v2.6.0 → v2.6.1) ([#946](https://github.com/woodleighschool/woodstar/issues/946)) ([11e4e43](https://github.com/woodleighschool/woodstar/commit/11e4e4309712885c854f3dd9b6fe94d96319eeba))
+* **go:** update module github.com/woodleighschool/goodies/auth (v1.2.0 → v1.2.1) ([#908](https://github.com/woodleighschool/woodstar/issues/908)) ([df9c9aa](https://github.com/woodleighschool/woodstar/commit/df9c9aaeeea0a93b0411cede9447d87998f7619f))
+* **go:** update module github.com/woodleighschool/goodies/bloby (v1.4.2 → v1.4.3) ([#909](https://github.com/woodleighschool/woodstar/issues/909)) ([e261084](https://github.com/woodleighschool/woodstar/commit/e261084c47c406e585ccc211b8e25356c39fea10))
+* **go:** update module github.com/woodleighschool/goodies/pglock (v0.1.2 → v0.1.3) ([#910](https://github.com/woodleighschool/woodstar/issues/910)) ([a0a7ccb](https://github.com/woodleighschool/woodstar/commit/a0a7ccb14e2c2348437a89800e0eb7ad2134d747))
+* **go:** update river monorepo (v0.51.2 → v0.51.3) ([#920](https://github.com/woodleighschool/woodstar/issues/920)) ([c66d247](https://github.com/woodleighschool/woodstar/commit/c66d247f883d3c5dae36fbe224463019c8e185d3))
+* **npm:** update dependency @base-ui/react (1.9.0 → 1.10.0) ([#924](https://github.com/woodleighschool/woodstar/issues/924)) ([e327a00](https://github.com/woodleighschool/woodstar/commit/e327a0015673b1f4b7a5bdccf59a1169f3ae2a3d))
+* **npm:** update dependency @codemirror/view (6.44.3 → 6.44.4) ([#939](https://github.com/woodleighschool/woodstar/issues/939)) ([c406c7d](https://github.com/woodleighschool/woodstar/commit/c406c7dc85c75b3c65911d7f5b22a894d032b0cd))
+* **npm:** update dependency @marcbachmann/cel-js (8.0.0 → 8.0.1) ([#948](https://github.com/woodleighschool/woodstar/issues/948)) ([33b4bf1](https://github.com/woodleighschool/woodstar/commit/33b4bf1a7d3be0d036606e9acb4ac4672f39115a))
+* **npm:** update dependency @tanstack/react-table (9.3.1 → 9.3.3) ([#931](https://github.com/woodleighschool/woodstar/issues/931)) ([3d8243a](https://github.com/woodleighschool/woodstar/commit/3d8243a41d5ba98caae9f3c75a762fc7462c72c3))
+* **npm:** update dependency @tanstack/react-table (9.3.3 → 9.3.4) ([#936](https://github.com/woodleighschool/woodstar/issues/936)) ([86a82f3](https://github.com/woodleighschool/woodstar/commit/86a82f33999d9e3054981893423f46d32eb23466))
+* **npm:** update dependency @tanstack/react-table (9.3.4 → 9.3.5) ([#940](https://github.com/woodleighschool/woodstar/issues/940)) ([620195a](https://github.com/woodleighschool/woodstar/commit/620195aef9151aabffb3e07c0fb9bb84d522c0ef))
+* **npm:** update dependency @tanstack/react-table (9.3.5 → 9.3.7) ([#944](https://github.com/woodleighschool/woodstar/issues/944)) ([b5ffa8a](https://github.com/woodleighschool/woodstar/commit/b5ffa8a281fbd182f510c38b4649e29bdb2b486e))
+* **npm:** update dependency @uiw/react-codemirror (4.25.14 → 4.25.15) ([#930](https://github.com/woodleighschool/woodstar/issues/930)) ([8faaa9a](https://github.com/woodleighschool/woodstar/commit/8faaa9ab5002e5f6ffb95dc1bc905deff38e4fde))
+* **npm:** update dependency @woodleighschool/bloby-client (1.3.2 → 1.3.3) ([#907](https://github.com/woodleighschool/woodstar/issues/907)) ([3087fff](https://github.com/woodleighschool/woodstar/commit/3087fffbf7571e1a460404b7edccd3d52bc4b0f0))
+* **npm:** update dependency filesize (11.0.36 → 11.0.37) ([#915](https://github.com/woodleighschool/woodstar/issues/915)) ([69a6abb](https://github.com/woodleighschool/woodstar/commit/69a6abb93b44812132e0da04d846f24fe6f3d008))
+* **npm:** update dependency filesize (11.0.37 → 11.0.38) ([#929](https://github.com/woodleighschool/woodstar/issues/929)) ([0990842](https://github.com/woodleighschool/woodstar/commit/099084232d4cb589285aef7ef0ce92f1a5144480))
+* **npm:** update dependency filesize (11.0.38 → 11.0.39) ([#932](https://github.com/woodleighschool/woodstar/issues/932)) ([b592f6e](https://github.com/woodleighschool/woodstar/commit/b592f6e784ca5c7848c06ee58732cfb896c5f0c3))
+* **npm:** update dependency filesize (11.0.39 → 11.0.40) ([#945](https://github.com/woodleighschool/woodstar/issues/945)) ([924ead1](https://github.com/woodleighschool/woodstar/commit/924ead146549835d27df8ceceafd7dd8ab05a3b2))
+* **npm:** update dependency lucide-react (1.93.0 → 1.94.0) ([#914](https://github.com/woodleighschool/woodstar/issues/914)) ([e07e47c](https://github.com/woodleighschool/woodstar/commit/e07e47c2628c9352e20d7b4cc1a9e3f4d2092775))
+* **npm:** update dependency lucide-react (1.94.0 → 1.95.0) ([#943](https://github.com/woodleighschool/woodstar/issues/943)) ([3e1f609](https://github.com/woodleighschool/woodstar/commit/3e1f609494d2808b7907299a5ae43793e286eb05))
+* **npm:** update dependency lucide-react (1.95.0 → 1.96.0) ([#947](https://github.com/woodleighschool/woodstar/issues/947)) ([0baad17](https://github.com/woodleighschool/woodstar/commit/0baad1761d14f2c14977707ddff0e7384ec9537f))
+* **npm:** update tanstack-query monorepo (5.108.7 → 5.108.8) ([#916](https://github.com/woodleighschool/woodstar/issues/916)) ([6f49ae4](https://github.com/woodleighschool/woodstar/commit/6f49ae4d159e32230ecea3b012e93c2f062dc4c6))
+* **npm:** update tanstack-query monorepo (5.108.8 → 5.108.9) ([#926](https://github.com/woodleighschool/woodstar/issues/926)) ([7f69f96](https://github.com/woodleighschool/woodstar/commit/7f69f96640ad547905b416e1a8ab4a01f14d416a))
+* **npm:** update tanstack-router monorepo ([#949](https://github.com/woodleighschool/woodstar/issues/949)) ([8a16341](https://github.com/woodleighschool/woodstar/commit/8a16341e584dc622b7cac38a205814f35167594f))
+* **npm:** update tanstack-router monorepo ([#950](https://github.com/woodleighschool/woodstar/issues/950)) ([5a0ed41](https://github.com/woodleighschool/woodstar/commit/5a0ed41fc654fd68a1a5e293ce138310af6ba5f7))
+
 ## [0.12.5](https://github.com/woodleighschool/woodstar/compare/v0.12.4...v0.12.5) (2026-12-17)
 
 
