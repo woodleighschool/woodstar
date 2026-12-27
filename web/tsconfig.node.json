@@ -12,5 +12,5 @@
     "composite": true,
     "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.node.tsbuildinfo"
   },
-  "include": ["vite.config.ts"]
+  "include": ["openapi-ts.config.ts", "vite.config.ts"]
 }

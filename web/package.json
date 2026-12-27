@@ -11,7 +11,7 @@
     "lint:fix": "oxlint --fix .",
     "typecheck": "tsc -b",
     "format": "oxfmt",
-    "openapi:types": "openapi-ts -i ./openapi.yaml -o ./src/lib/api-client -c @hey-api/client-fetch --plugins @hey-api/typescript @hey-api/sdk"
+    "openapi:types": "openapi-ts"
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",
@@ -50,7 +50,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@hey-api/openapi-ts": "0.99.0",
+    "@hey-api/openapi-ts": "0.0.0-next-20260930190945",
     "@tailwindcss/vite": "^4.3.5",
     "@tanstack/eslint-plugin-query": "^5.108.9",
     "@tanstack/eslint-plugin-router": "^1.163.1",
