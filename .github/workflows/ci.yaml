@@ -96,75 +96,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: arbitre --online --shellcheck= --format github
 
-  stemma:
-    name: Stemma Plugin
-    runs-on: ubuntu-26.04
-    timeout-minutes: 30
-    services:
-      postgres:
-        image: postgres:19@sha256:a3b48114862b375a73475637947e96ac529f8833eb805f85e9b3c7257e5f03e8
-        env:
-          POSTGRES_USER: woodstar
-          POSTGRES_PASSWORD: woodstar
-          POSTGRES_DB: postgres
-        ports:
-          - 5432:5432
-        options: >-
-          --health-cmd "pg_isready -U woodstar -d postgres"
-          --health-interval 2s
-          --health-timeout 3s
-          --health-retries 30
-    steps:
-      - name: Checkout
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          persist-credentials: false
-
-      - name: Set up mise
-        uses: jdx/mise-action@c722c743dbd892aaee8cd40b27c07c71f159aa28 # v5.7.0
-        with:
-          install_args: --locked go golangci-lint go:golang.org/x/vuln/cmd/govulncheck
-
-      - name: Resolve Go cache
-        id: go-cache
-        run: |
-          echo "build=$(go env GOCACHE)" >> "$GITHUB_OUTPUT"
-          echo "modules=$(go env GOMODCACHE)" >> "$GITHUB_OUTPUT"
-          echo "version=$(go env GOVERSION)" >> "$GITHUB_OUTPUT"
-
-      - name: Cache Go modules and build
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: |
-            ${{ steps.go-cache.outputs.build }}
-            ${{ steps.go-cache.outputs.modules }}
-          key: ${{ runner.os }}-${{ runner.arch }}-go-${{ steps.go-cache.outputs.version }}-${{ hashFiles('stemma/go.sum') }}
-          restore-keys: ${{ runner.os }}-${{ runner.arch }}-go-
-
-      - name: Cache golangci-lint
-        uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
-        with:
-          path: ~/.cache/golangci-lint
-          key: ${{ runner.os }}-${{ runner.arch }}-stemma-golangci-lint-${{ hashFiles('stemma/go.sum', 'stemma/.golangci.yml', 'mise.lock') }}
-
-      - name: Check Go formatting
-        run: mise run //stemma:fmt-check
-
-      - name: Check Go module tidiness
-        run: mise run //stemma:tidy-check
-
-      - name: Run Go lint
-        run: mise run //stemma:lint
-
-      - name: Run PostgreSQL integration tests
-        run: mise run //stemma:test-postgres
-
-      - name: Build Stemma destination
-        run: mise run //stemma:build
-
-      - name: Run govulncheck
-        run: mise run //stemma:vulncheck
-
   frontend:
     name: Frontend
     runs-on: ubuntu-26.04
@@ -282,7 +213,6 @@ jobs:
     needs:
       - docs
       - backend
-      - stemma
       - e2e
       - frontend
       - go-vulncheck

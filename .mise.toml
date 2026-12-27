@@ -21,7 +21,7 @@ pin = true
 lockfile = true
 
 [monorepo]
-config_roots = ["web", "docs", "stemma"]
+config_roots = ["web", "docs"]
 lockfile = true
 
 [tasks.go-deps]

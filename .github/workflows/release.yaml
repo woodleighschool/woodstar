@@ -9,7 +9,6 @@ on:
     paths-ignore:
       - "**.md"
       - docs/**
-      - stemma/**
       - .release-please-manifest.json
   release:
     types:
@@ -51,9 +50,6 @@ jobs:
 
   release:
     needs: versions
-    if: >-
-      github.event_name == 'push' ||
-      !startsWith(github.event.release.tag_name, 'stemma-')
     name: Server
     permissions:
       contents: read
@@ -87,9 +83,7 @@ jobs:
 
   goreleaser:
     name: GoReleaser
-    if: >-
-      github.event_name == 'release' &&
-      !startsWith(github.event.release.tag_name, 'stemma-')
+    if: github.event_name == 'release'
     runs-on: ubuntu-26.04
     timeout-minutes: 35
     permissions:

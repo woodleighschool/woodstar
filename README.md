@@ -20,7 +20,7 @@ Manages macOS devices with Munki, Santa, and Orbit/osquery.
 - osquery reports, policies, live queries, and dynamic labels
 - Entra directory sync for people, groups, and user affinity
 - Distribution-point workers for local package delivery
-- Stemma plugin for publishing installers and Munki metadata
+- Publish installers and Munki metadata from Stemma
 
 ## 🚀 Usage
 

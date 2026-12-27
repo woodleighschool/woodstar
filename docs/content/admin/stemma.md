@@ -6,17 +6,14 @@ description: Publish software to Woodstar from a Stemma catalog.
 
 # Stemma
 
-The Woodstar plugin for [Stemma](https://woodleighschool.github.io/stemma/) publishes prepared installers and native Munki settings through the administrative API. This page covers what the plugin adds; Stemma's documentation covers catalogs, sources and commands.
+[Stemma](https://woodleighschool.github.io/stemma/publishing#woodstar) publishes installers, icons and native Munki settings through Woodstar's administrative API.
 
 ## Connect
 
-Create an [API key](../configuration/authentication#api-keys) whose account can edit Munki software and packages. Declare the plugin and a connection in the Stemma project:
+Create an [API key](../configuration/authentication#api-keys) for an account that can edit Munki software and packages. Set `url` to the server's HTTPS origin.
 
 ```yaml
 spec:
-  plugins:
-    woodstar:
-      image: ghcr.io/woodleighschool/woodstar/stemma:TAG@sha256:DIGEST
   destinations:
     woodstar:
       operation: woodstar
@@ -25,11 +22,7 @@ spec:
         api_key: "{{ env.WOODSTAR_API_KEY }}"
 ```
 
-Each release publishes the plugin at `ghcr.io/woodleighschool/woodstar/stemma`, tagged with the release; see [using plugins](https://woodleighschool.github.io/stemma/plugins) for pinning and updates. `url` is the server's HTTPS origin.
-
 ## Software settings
-
-A software document sets the plugin's fields under its destination alias:
 
 ```yaml
 apiVersion: stemma/v1alpha1
@@ -54,7 +47,7 @@ spec:
         keep: 2
 ```
 
-`pkginfo` takes native Munki fields, including `RestartAction`, `receipts[].packageid`, `installs[].CFBundleIdentifier`, `items_to_copy`, scripts, alerts and installer environment variables. `name` defaults to the resource name. The plugin derives receipts, installed size, restart action, minimum OS, detection and removal settings from the prepared installer, and `items_to_copy` for an application in a DMG. Fields you set override derived values; a derived value that disappears clears its field.
+`pkginfo` takes native Munki fields, including `RestartAction`, `receipts[].packageid`, `installs[].CFBundleIdentifier`, `items_to_copy`, scripts, alerts and installer environment variables. `name` defaults to the resource name. Stemma derives receipts, installed size, restart action, minimum OS, detection and removal settings from the prepared installer, and `items_to_copy` for an application in a DMG. Fields you set override derived values; a derived value that disappears clears its field.
 
 Updates are sparse. Omitted fields stay unchanged, supplied lists replace their collections, and explicit `false`, `[]` and supported `null` values keep their meaning:
 
@@ -67,7 +60,7 @@ pkginfo:
 
 ## Targets
 
-Targets deploy software in place of repository catalogs. Write labels by their exact name; an unknown label fails before anything is written:
+Write labels by their exact name. Built-in labels such as `All Hosts` can only be included. Unknown labels and invalid exclusions fail before any writes.
 
 ```yaml
 targets:
@@ -99,7 +92,7 @@ Unknown or ambiguous names fail before anything is written, and `[]` clears the 
 
 ## Icons
 
-The plugin publishes a resource's [declared icon](https://woodleighschool.github.io/stemma/mac-software#icons) as those exact bytes through the icon API. It creates a missing icon, replaces one whose content changed and keeps published artwork when the resource declares none. Icon changes never create a package version or upload the installer again.
+Stemma publishes a resource's [declared icon](https://woodleighschool.github.io/stemma/mac-software#icons) as those exact bytes through the icon API. It creates a missing icon, replaces one whose content changed and keeps published artwork when the resource declares none. Icon changes never create a package version or upload the installer again.
 
 ## Items without an installer
 
@@ -125,10 +118,10 @@ spec:
           touch /Library/ManagedMarker
 ```
 
-Munki runs the scripts on targeted clients; the plugin stores them without running them. The version identifies the package, so script or metadata edits at the same version update it in place.
+Munki runs the scripts on targeted clients. The version identifies the package, so script or metadata edits at the same version update it in place.
 
 ## Identity and retention
 
-The plugin keeps nothing between runs. Software names are unique and so is a version within its software, so it finds the declared title by exact name and its package by version, plans drift against them and converges on apply. Publishing over existing software takes it over; there is no separate adoption step. A package with the declared version but different installer bytes is drift and is replaced in place. An interrupted run is simply run again, and it uploads whatever the repository does not yet hold.
+Stemma finds a title by exact name and a package by version. It updates matching records in place, including records created outside Stemma. A retry uploads only missing or changed content.
 
-`retention.keep` applies to every package under the software, including versions published before Stemma. It keeps the declared version and the most recently created others up to the count. Packages pinned by a target or referenced by another package's `requires` or `update_for` stay protected and may exceed it. Cleanup runs after publication and targeting succeed.
+`retention.keep` counts the declared version and the newest other packages by creation time. Targets, `requires` and `update_for` protect pinned packages even when that exceeds the count. A pin released during a run can be pruned on the next run.
