@@ -132,8 +132,8 @@ github.com/stretchr/testify v1.12.1 h1:EuwCh5fleGS7H32xRwO3wRGT7DxrDhLAT6FF8MpWD
 github.com/stretchr/testify v1.12.1/go.mod h1:MDEgiDPPsNp5cuIrHPPCyornHKgEVbtFUmoNlxoYthg=
 github.com/woodleighschool/goodies/auth v1.2.1 h1:yz+ABFD+Tu/K5ZXMVPlJVi9U3z3rB1pjCv2NiifzCiY=
 github.com/woodleighschool/goodies/auth v1.2.1/go.mod h1:KKwfWy7JYBc9J5Rx4vYHqGx3lK/IVhF+nm/WBZ9MRzk=
-github.com/woodleighschool/goodies/bloby v1.4.4 h1:gmrtjuinNuSvZP+nfRrp2iyfg6dBpQ8nnsA/5LYDxyQ=
-github.com/woodleighschool/goodies/bloby v1.4.4/go.mod h1:i3Evw/Zhrsb9r6I3Ci3dh3othPmxkJkCdm0ZbeXkfZQ=
+github.com/woodleighschool/goodies/bloby v1.4.5 h1:p5oxszFKEIYVL0EvaZNcHG8JjU2dSSBheyI19u19W48=
+github.com/woodleighschool/goodies/bloby v1.4.5/go.mod h1:i3Evw/Zhrsb9r6I3Ci3dh3othPmxkJkCdm0ZbeXkfZQ=
 github.com/woodleighschool/goodies/pglock v0.1.2 h1:tO1MV62WTutYb2fGhGQ7f20Mmzy9MoAa+y6AG9H0WP8=
 github.com/woodleighschool/goodies/pglock v0.1.2/go.mod h1:8p/jUPGfzIDGZJRsAzx1q8BiPc82DsBsvS5FWYMyAf4=
 github.com/woodleighschool/stemma v0.12.4 h1:sNs4A2UUwj2AKSGxu++n4AJWkuTRyjx90p1171dOrP0=
