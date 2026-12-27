@@ -383,8 +383,8 @@ github.com/woodleighschool/goodies/auth v1.2.1 h1:yz+ABFD+Tu/K5ZXMVPlJVi9U3z3rB1
 github.com/woodleighschool/goodies/auth v1.2.1/go.mod h1:KKwfWy7JYBc9J5Rx4vYHqGx3lK/IVhF+nm/WBZ9MRzk=
 github.com/woodleighschool/goodies/bloby v1.4.5 h1:p5oxszFKEIYVL0EvaZNcHG8JjU2dSSBheyI19u19W48=
 github.com/woodleighschool/goodies/bloby v1.4.5/go.mod h1:i3Evw/Zhrsb9r6I3Ci3dh3othPmxkJkCdm0ZbeXkfZQ=
-github.com/woodleighschool/goodies/pglock v0.1.3 h1:dF4mruXSbFJWAC93ygJij2wJ8RUODXsZ0fesOgvWAxU=
-github.com/woodleighschool/goodies/pglock v0.1.3/go.mod h1:oWEPJ3YTiaL5wgHUPcwHPEKyEgxEjm3u/uK5mR4IX6A=
+github.com/woodleighschool/goodies/pglock v0.1.4 h1:yF7OMap3qaHXFfQOpCDROR3KHmCYKgHjZ4q9D5hItn0=
+github.com/woodleighschool/goodies/pglock v0.1.4/go.mod h1:dpzVrZs+8531Txlkto0WCyhfqkLOySSgioRFDC6Ah7I=
 github.com/x448/float16 v0.8.4 h1:qLwI1I70+NjRFUR3zs1JPUCgaCXSh3SW62uAKT1mSBM=
 github.com/x448/float16 v0.8.4/go.mod h1:14CWIYCyZA/cWjXOioeEpHeN/83MdbZDRQHoFcYsOfg=
 github.com/yuin/goldmark v1.2.1/go.mod h1:3hX8gzYuyVAZsxl0MRgGTJEmQBFcNTphYh9decYSb74=
