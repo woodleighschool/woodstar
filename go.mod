@@ -21,7 +21,7 @@ require (
 	github.com/microsoft/kiota-abstractions-go v1.12.4
 	github.com/microsoftgraph/msgraph-sdk-go v1.109.0
 	github.com/microsoftgraph/msgraph-sdk-go-core v1.4.1
-	github.com/oapi-codegen/runtime v1.10.0
+	github.com/oapi-codegen/runtime v1.10.1
 	github.com/oschwald/geoip2-golang/v2 v2.6.1
 	github.com/pressly/goose/v3 v3.30.2
 	github.com/riverqueue/river v0.51.3
