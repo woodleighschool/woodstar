@@ -15,8 +15,8 @@ import (
 	"github.com/go-chi/chi/v5"
 	chimiddleware "github.com/go-chi/chi/v5/middleware"
 	"github.com/rs/cors"
-	"github.com/woodleighschool/goodies/auth/authn"
-	authhuma "github.com/woodleighschool/goodies/auth/huma"
+	"github.com/woodleighschool/goodies/auth/v2/authn"
+	authhuma "github.com/woodleighschool/goodies/auth/v2/huma"
 
 	"github.com/woodleighschool/woodstar/internal/api/middleware"
 	"github.com/woodleighschool/woodstar/internal/config"

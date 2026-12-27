@@ -4,7 +4,7 @@ import (
 	"context"
 	"errors"
 
-	"github.com/woodleighschool/goodies/auth/authn"
+	"github.com/woodleighschool/goodies/auth/v2/authn"
 
 	"github.com/woodleighschool/woodstar/internal/fault"
 	"github.com/woodleighschool/woodstar/internal/postgres"

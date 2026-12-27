@@ -6,7 +6,7 @@ import (
 	"log/slog"
 	"testing"
 
-	"github.com/woodleighschool/goodies/auth/authn"
+	"github.com/woodleighschool/goodies/auth/v2/authn"
 )
 
 func TestRecordUserBuildsActorSnapshot(t *testing.T) {

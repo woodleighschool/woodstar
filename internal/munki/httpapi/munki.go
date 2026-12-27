@@ -3,9 +3,9 @@ package httpapi
 import (
 	"log/slog"
 
-	"github.com/woodleighschool/goodies/auth/authz"
-	authhttp "github.com/woodleighschool/goodies/auth/http"
-	authhuma "github.com/woodleighschool/goodies/auth/huma"
+	"github.com/woodleighschool/goodies/auth/v2/authz"
+	authhttp "github.com/woodleighschool/goodies/auth/v2/http"
+	authhuma "github.com/woodleighschool/goodies/auth/v2/huma"
 
 	"github.com/woodleighschool/goodies/bloby"
 	"github.com/woodleighschool/woodstar/internal/api"

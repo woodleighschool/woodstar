@@ -8,7 +8,7 @@ import (
 	"time"
 
 	"github.com/danielgtaylor/huma/v2"
-	authhuma "github.com/woodleighschool/goodies/auth/huma"
+	authhuma "github.com/woodleighschool/goodies/auth/v2/huma"
 
 	"github.com/woodleighschool/woodstar/internal/activity"
 	"github.com/woodleighschool/woodstar/internal/api"

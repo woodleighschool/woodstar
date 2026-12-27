@@ -6,7 +6,7 @@ require (
 	github.com/danielgtaylor/huma/v2 v2.41.0
 	github.com/go-chi/chi/v5 v5.5.0
 	github.com/invopop/jsonschema v0.14.0
-	github.com/woodleighschool/goodies/auth v1.2.1
+	github.com/woodleighschool/goodies/auth/v2 v2.0.0
 	github.com/woodleighschool/goodies/bloby v1.4.5
 	github.com/woodleighschool/stemma v0.12.4
 	github.com/woodleighschool/woodstar v0.12.5
@@ -66,6 +66,7 @@ require (
 	github.com/riverqueue/river/rivertype v0.51.2 // indirect
 	github.com/rs/cors v1.11.1 // indirect
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.3 // indirect
+	github.com/woodleighschool/goodies/auth v1.2.0 // indirect
 	github.com/woodleighschool/goodies/pglock v0.1.2 // indirect
 	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
 	go.uber.org/multierr v1.11.0 // indirect

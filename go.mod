@@ -30,7 +30,7 @@ require (
 	github.com/rs/cors v1.11.1
 	github.com/spf13/cobra v1.10.2
 	github.com/testcontainers/testcontainers-go v0.45.0
-	github.com/woodleighschool/goodies/auth v1.2.1
+	github.com/woodleighschool/goodies/auth/v2 v2.0.0
 	github.com/woodleighschool/goodies/bloby v1.4.5
 	github.com/woodleighschool/goodies/pglock v0.1.3
 	golang.org/x/sys v0.51.0

@@ -15,9 +15,9 @@ import (
 	"github.com/danielgtaylor/huma/v2"
 	"github.com/danielgtaylor/huma/v2/adapters/humachi"
 	"github.com/go-chi/chi/v5"
-	"github.com/woodleighschool/goodies/auth/authn"
-	authhttp "github.com/woodleighschool/goodies/auth/http"
-	authhuma "github.com/woodleighschool/goodies/auth/huma"
+	"github.com/woodleighschool/goodies/auth/v2/authn"
+	authhttp "github.com/woodleighschool/goodies/auth/v2/http"
+	authhuma "github.com/woodleighschool/goodies/auth/v2/huma"
 
 	"github.com/woodleighschool/woodstar/internal/api"
 )
