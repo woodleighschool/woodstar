@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"testing"
 
-	"github.com/woodleighschool/goodies/auth/authn"
+	"github.com/woodleighschool/goodies/auth/v3/authn"
 
 	"github.com/woodleighschool/woodstar/internal/fault"
 )
