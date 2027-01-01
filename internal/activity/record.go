@@ -4,7 +4,7 @@ import (
 	"context"
 	"log/slog"
 
-	"github.com/woodleighschool/goodies/auth/authn"
+	"github.com/woodleighschool/goodies/auth/v3/authn"
 )
 
 // Recorder accepts activity events from capability owners.

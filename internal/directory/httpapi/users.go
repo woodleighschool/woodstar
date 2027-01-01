@@ -7,7 +7,7 @@ import (
 	"net/http"
 
 	"github.com/danielgtaylor/huma/v2"
-	authhuma "github.com/woodleighschool/goodies/auth/huma"
+	authhuma "github.com/woodleighschool/goodies/auth/v3/huma"
 
 	"github.com/woodleighschool/woodstar/internal/api"
 	"github.com/woodleighschool/woodstar/internal/directory"

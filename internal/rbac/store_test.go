@@ -4,7 +4,7 @@ import (
 	"errors"
 	"testing"
 
-	"github.com/woodleighschool/goodies/auth/authz"
+	"github.com/woodleighschool/goodies/auth/v3/authz"
 )
 
 func TestDatabaseAccessRejectsUnexpectedLevels(t *testing.T) {

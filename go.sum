@@ -379,8 +379,8 @@ github.com/tklauser/numcpus v0.12.0 h1:NR85qdvHA9pFse3x3weVZ0r0ST8R6l5RHbZrlRaqo
 github.com/tklauser/numcpus v0.12.0/go.mod h1:ABHeXzJnr/qqwguhClkZKT1/8VABcYrsyUiUGobwWJg=
 github.com/vmware-labs/yaml-jsonpath v0.3.2 h1:/5QKeCBGdsInyDCyVNLbXyilb61MXGi9NP674f9Hobk=
 github.com/vmware-labs/yaml-jsonpath v0.3.2/go.mod h1:U6whw1z03QyqgWdgXxvVnQ90zN1BWz5V+51Ewf8k+rQ=
-github.com/woodleighschool/goodies/auth v1.2.1 h1:yz+ABFD+Tu/K5ZXMVPlJVi9U3z3rB1pjCv2NiifzCiY=
-github.com/woodleighschool/goodies/auth v1.2.1/go.mod h1:KKwfWy7JYBc9J5Rx4vYHqGx3lK/IVhF+nm/WBZ9MRzk=
+github.com/woodleighschool/goodies/auth/v3 v3.0.0 h1:Xvnr/YKRDMIb1uNZEyMU+R8SBtL/yhX1fqXW2UGH5tQ=
+github.com/woodleighschool/goodies/auth/v3 v3.0.0/go.mod h1:zUWJNBDi+DCaTUk6d/GkyloR+p3kqAl2PguUa3XGrZ0=
 github.com/woodleighschool/goodies/bloby v1.4.5 h1:p5oxszFKEIYVL0EvaZNcHG8JjU2dSSBheyI19u19W48=
 github.com/woodleighschool/goodies/bloby v1.4.5/go.mod h1:i3Evw/Zhrsb9r6I3Ci3dh3othPmxkJkCdm0ZbeXkfZQ=
 github.com/woodleighschool/goodies/pglock v0.1.4 h1:yF7OMap3qaHXFfQOpCDROR3KHmCYKgHjZ4q9D5hItn0=

@@ -3,7 +3,7 @@ package rbac
 
 import (
 	"github.com/danielgtaylor/huma/v2"
-	"github.com/woodleighschool/goodies/auth/authz"
+	"github.com/woodleighschool/goodies/auth/v3/authz"
 
 	"github.com/woodleighschool/woodstar/internal/openapischema"
 )
