@@ -27,7 +27,7 @@ require (
 	github.com/riverqueue/river v0.51.3
 	github.com/riverqueue/river/riverdriver/riverpgxv5 v0.51.3
 	github.com/riverqueue/river/rivertype v0.51.3
-	github.com/rs/cors v1.11.1
+	github.com/rs/cors v1.12.0
 	github.com/spf13/cobra v1.10.2
 	github.com/testcontainers/testcontainers-go v0.45.0
 	github.com/woodleighschool/goodies/auth v1.2.1
